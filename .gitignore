@@ -1,1 +1,11 @@
 __pycache__/
+*.pyc
+.venv/
+
+*.pdf
+*.docx
+
+
+# Archivos temporales del sistema
+Thumbs.db
+.DS_Store
